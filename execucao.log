@@ -1,0 +1,117 @@
+2026-06-22 13:56:12,372 [INFO] Iniciando a bateria de experimentos de alocação de salas...
+2026-06-22 13:57:20,878 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 13:57:21,440 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 13:57:21,442 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 13:57:21,865 [INFO] Gerando síntese do trabalho em Markdown...
+2026-06-22 13:57:21,865 [INFO] Síntese salva com sucesso em 'sintese_trabalho.md'.
+2026-06-22 13:57:21,865 [INFO] Processo mestre concluído com sucesso!
+2026-06-22 16:53:34,575 [INFO] Iniciando a bateria de experimentos de alocação de salas com 30 recortes (seeds)...
+2026-06-22 17:05:01,607 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 17:05:02,223 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:05:02,225 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:05:02,643 [INFO] Gerando síntese do trabalho em Markdown...
+2026-06-22 17:05:02,643 [INFO] Síntese salva com sucesso em 'sintese_trabalho.md'.
+2026-06-22 17:05:02,643 [INFO] Processo mestre concluído com sucesso!
+2026-06-22 17:25:04,888 [INFO] Iniciando a bateria de experimentos de alocação de salas com 3 recortes (seeds)...
+2026-06-22 17:26:13,486 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 17:26:14,331 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:26:14,333 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:26:14,750 [INFO] Gerando síntese do trabalho em Markdown...
+2026-06-22 17:26:14,763 [INFO] Síntese salva com sucesso em 'sintese_trabalho.md'.
+2026-06-22 17:26:14,763 [INFO] Processo mestre concluído com sucesso!
+2026-06-22 17:33:47,695 [INFO] Iniciando a bateria de experimentos de alocação de salas com 3 recortes (seeds)...
+2026-06-22 17:35:04,077 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 17:35:04,674 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:35:04,676 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:35:05,118 [INFO] Gerando síntese do trabalho em Markdown...
+2026-06-22 17:35:05,118 [INFO] Síntese salva com sucesso em 'sintese_trabalho.md'.
+2026-06-22 17:35:05,118 [INFO] Processo mestre concluído com sucesso!
+2026-06-22 17:38:27,830 [INFO] Iniciando a bateria de experimentos (rigid) com 3 recortes (seeds)...
+2026-06-22 17:38:55,419 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 17:38:55,889 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:38:55,891 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:38:56,312 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 17:38:56,319 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 17:38:56,607 [INFO] Processo mestre concluído com sucesso (rigid)!
+2026-06-22 17:43:10,109 [INFO] Iniciando a bateria de experimentos (rigid) com 3 recortes (seeds)...
+2026-06-22 17:43:46,177 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 17:43:46,677 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:43:46,679 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 17:43:47,142 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 17:43:47,148 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 17:43:47,502 [INFO] Processo mestre concluído com sucesso (rigid)!
+2026-06-22 18:04:11,399 [INFO] Iniciando a bateria de experimentos (fragmented) com 3 recortes (seeds)...
+2026-06-22 18:05:26,485 [INFO] Iniciando a bateria de experimentos (fragmented) com 3 recortes (seeds)...
+2026-06-22 18:06:42,508 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 18:06:43,337 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:06:43,341 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:06:43,817 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:06:43,820 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:06:44,122 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:06:44,128 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:06:44,464 [INFO] Processo mestre concluído com sucesso (fragmented)!
+2026-06-22 18:06:45,736 [INFO] Iniciando a bateria de experimentos (rigid) com 3 recortes (seeds)...
+2026-06-22 18:07:21,914 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 18:07:22,400 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:07:22,402 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:07:22,842 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:07:22,844 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:07:23,105 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:07:23,112 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:07:23,458 [INFO] Processo mestre concluído com sucesso (rigid)!
+2026-06-22 18:16:23,230 [INFO] Iniciando a bateria de experimentos (fragmented) com 3 recortes (seeds)...
+2026-06-22 18:17:40,185 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 18:17:40,688 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:40,691 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,131 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,133 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,363 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,366 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,603 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,605 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:17:41,913 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:17:41,919 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:17:42,256 [INFO] Processo mestre concluído com sucesso (fragmented)!
+2026-06-22 18:17:44,128 [INFO] Iniciando a bateria de experimentos (rigid) com 3 recortes (seeds)...
+2026-06-22 18:18:20,824 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 18:18:21,351 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:21,354 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:21,789 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:21,791 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:22,034 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:22,037 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:22,272 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:22,274 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:18:22,598 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:18:22,604 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:18:22,952 [INFO] Processo mestre concluído com sucesso (rigid)!
+2026-06-22 18:24:27,153 [INFO] Iniciando a bateria de experimentos (fragmented) com 30 recortes (seeds)...
+2026-06-22 18:37:25,657 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 18:37:26,204 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:26,207 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:26,448 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:26,451 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:26,783 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:26,786 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:27,008 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:27,011 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:27,246 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:27,249 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:37:27,595 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:37:27,602 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:37:27,959 [INFO] Processo mestre concluído com sucesso (fragmented)!
+2026-06-22 18:37:31,158 [INFO] Iniciando a bateria de experimentos (rigid) com 30 recortes (seeds)...
+2026-06-22 18:43:42,550 [INFO] Experimentos concluídos. Iniciando análises estatísticas e geração de gráficos...
+2026-06-22 18:43:43,595 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:43,600 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:43,838 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:43,841 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,103 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,106 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,348 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,352 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,594 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,597 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-22 18:43:44,959 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:43:44,965 [WARNING] findfont: Failed to find font weight bold, now using 400.
+2026-06-22 18:43:45,323 [INFO] Processo mestre concluído com sucesso (rigid)!

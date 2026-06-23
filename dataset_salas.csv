@@ -1,0 +1,107 @@
+,Ord,LOCAL,TIPO,DPTO,LAT,LONG,REF,HorFun2a,HorFun3a,HorFun4a,HorFun5a,HorFun6a,VERSÃO 1 (21/11/25),VERSÃO 2 (31/07/26)
+0,1,Ateliê 1,Ateliê,DAU,-3.089295,-59.963974,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+1,2,Ateliê 2,Ateliê,DAU,-3.0892467,-59.964104,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+2,3,Ateliê 3,Ateliê,DAU,-3.0893767,-59.964035,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+3,4,Ateliê 4,Ateliê,DAU,-3.0893016,-59.964115,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+4,5,Auditório do CETELI,Auditório,CETELI,-3.088407,-59.962944,Pavilhão Prof. Nilmar Lins Pimenta - Térreo,?,?,?,?,?,Concluído,-
+5,6,Auditório Rio Javari,Auditório,FT,-3.0890834,-59.96359,Bloco Nelson Ribeiro - Térreo,08h-22h,08h-22h,08h-22h,08h-22h,08h-22h,Concluído,-
+6,7,Auditório Rio Jutaí,Auditório,FT,-3.0889466,-59.963524,Bloco Nelson Ribeiro - Térreo,08h-22h,08h-22h,08h-22h,08h-22h,08h-22h,Concluído,-
+7,8,Laboratório de Acionamento Hidráulico e Pneumático,Laboratório,DEMEC,-3.08874,-59.964115,Pavilhão Rio Juruá - Térreo,08h - 18h,08h-12h; 14h-18h,08h - 18h,08h - 18h,08h - 18h,Concluído,-
+8,9,Laboratório de Aprendizagem Organizacional Eureka,Multiuso,DEP,-3.08785,-59.964298,Bloco Vilar Fiuza - Térreo,14h-21h,14h-21h,14h-21h,14h-21h,14h-21h,Concluído,-
+9,10,Laboratório de Comandos Elétricos,Laboratório,DTEC,?,?,?,?,?,?,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+10,11,Laboratório de Comunicação Visual e Video Desing (COMVideo),Laboratório,DEG,-3.089052,-59.963097,Pavilhão Rio Japurá - Térreo,?,?,?,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+11,12,Laboratório de Conforto Térmico e Acústico,Laboratório,DAU,-3.08907,-59.963932,Pavilhão Rio Tapauá - Térreo,?,?,08h-12h,?,08h-12h,Concluído,-
+12,13,Laboratório de Controle,Laboratório,DEL,?,?,Pavilhão Rio Tefé,?,?,?,08h-12h; 14h-21h,08h-12h; 14h-21h,Concluído,-
+13,14,Laboratório de Controle Aplicado a Sistemas Elétricos de Potência (LACSPOT),Laboratório,DEL,?,?,?,?,?,?,08h-12h; 14h-20h30,08h-12h; 14h-20h30,Concluído,-
+14,15,Laboratório de Controle de Qualidade (LCQ),Laboratório,DEQ,?,?,Pavilhão Rio Xingú,08h-22h,08h-22h,08h-22h,08h-22h,08h-22h,Concluído,-
+15,16,Laboratório de Design de Produtos (LADEP),Laboratório,DEG,-3.089072,-59.963085,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+16,17,Laboratório de Eletrônica I (LAB1),Laboratório,DTEC,?,?,Pavilhão Rio Purus,?,?,?,?,?,Concluído,-
+17,18,Laboratório de Eletrônica II (LAB2),Laboratório,DTEC,-3.088737,-59.963135,Pavilhão Rio Purus,?,?,?,?,?,Concluído,-
+18,19,Laboratório de Eletrônica III (LAB 3),Laboratório,DTEC,-3.088828,-59.96294,Pavilhão Rio Purus,?,?,?,?,?,Concluído,-
+19,20,Laboratório de Ensaio de Materiais (LEM),Laboratório,DEC,?,?,Pavilhão Rio Trombetas,?,?,?,?,?,Concluído,-
+20,21,Laboratório de Ensaios Físico-Químicos dos Materias (LFQM),Laboratório,DEMA,-3.087932,-59.963487,Pavilhão Rio Trombetas,08h-18h,08h-18h,08h-18h,08h-18h,08h-18h,Concluído,-
+21,22,Laboratório de Ensaios Mecânicos (LEM),Laboratório,DEC,?,?,Pavilhão Rio Trombetas,?,?,?,?,?,Concluído,-
+22,23,Laboratório de Hidráulica (LH),Laboratório,DEC,?,?,Pavilhão Rio Nhamundá - Térreo,?,?,?,?,?,Concluído,-
+23,24,Laboratório de Indústria 4.0 (Super),Laboratório,DEP,-3.087845,-59.964157,Bloco Vilar Fiuza - 1o A,?,?,?,?,?,Concluído,-
+24,25,Laboratório de Informática (Super),Laboratório,DEP,-3.087818,-59.964314,Bloco Vilar Fiuza - 1o A,?,?,?,?,?,Concluído,-
+25,26,Laboratório de Informática (Super),Laboratório,DTEC,-3.088753,-59.96336,Pavilhão Rio Purus,?,?,?,?,?,Concluído,-
+26,27,Laboratório de Informática I (LIFT I),Laboratório,DTEC,?,?,Pavilhão Rio Purus,?,?,?,?,?,Concluído,-
+27,28,Laboratório de Informática II (LIFT II),Laboratório,FT,-3.0884583,-59.963963,Pavilhão Rio Canumã - Térreo,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,Concluído,-
+28,29,Laboratório de Informática III (LIFT III),Laboratório,FT,-3.0884182,-59.964088,Pavilhão Rio Canumã - Térreo,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,Concluído,-
+29,30,Laboratório de Máquinas Elétricas,Laboratório,DEL,-3.088407,-59.96323,Pavilhão Rio Madeira - Térreo,?,?,?,?,?,Concluído,-
+30,31,Laboratório de Marcenaria,Laboratório,DEG,?,?,"Bloco 'M', Setor Sul",?,?,?,?,?,Concluído,-
+31,32,Laboratório de Materiais de Construção (LMC),Laboratório,DEC,?,?,?,?,?,?,?,?,Concluído,-
+32,33,Laboratório de Matérias da Amazônia e Compósitos (LaMAC),Laboratório,DEMA,?,?,Pavilhão Rio Juruá - Térreo,?,?,?,?,?,Concluído,-
+33,34,Laboratório de Mecânica dos Solos (LMS),Laboratório,DEC,?,?,Pavilhão Rio Xingú,?,?,?,?,?,Concluído,-
+34,35,Laboratório de Mecânica e Usinagem,Laboratório,DEMEC,-3.0887218,-59.964218,Pavilhão Rio Juruá - Térreo,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+35,36,Laboratório de Metais,Laboratório,DEG,-3.089075,-59.962978,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+36,37,Laboratório de Metodologias Ativas,Laboratório,DTEC,-3.08877,-59.9631,?,?,?,?,?,?,Concluído,-
+37,38,Laboratório de Metrologia,Laboratório,DEMEC,-3.0888016,-59.964039,Pavilhão Rio Juruá - Térreo,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+38,39,Laboratório de Pavimentação (LPAV),Laboratório,DEC,?,?,Pavilhão Rio Xingú,?,?,?,?,?,Concluído,-
+39,40,Laboratório de Pesquisa do PPGEM,Laboratório,?,-3.087868,-59.963997,Bloco Vilar Fiuza - Térreo,,?,?,?,?,Concluído,-
+40,41,Laboratório de Pesquisa em Materiais Cerâmicos (LPMC),Laboratório,DEMA,-3.087923,-59.963402,Pavilhão Rio Trombetas,?,?,?,?,?,Concluído,-
+41,42,Laboratório de Pesquisa Operacional e Simulação (LAPO),Laboratório,DEP,-3.087855,-59.964176,Bloco Vilar Fiuza - Térreo,?,?,?,?,?,Concluído,-
+42,43,Laboratório de Petrofísica (LABPET),Laboratório,DEPEG,-3.0891,-59.964115,Pavilhão Rio Tapauá - Térreo,13h-20h,13h-17h,13h-20h,13h-17h,10h-12h,Concluído,-
+43,44,Laboratório de Petróleo e Gás I,Laboratório,DEPEG,-3.087835,-59.964069,Pavilhão Rio Canumã - Térreo,09-11 e 14-19,09-11 e 14-19,09-11 e 14-19,09-11 e 14-19,10h-12h,Concluído,-
+44,45,Laboratório de Processamento de Materiais Tecnológicos (LPMAT),Laboratório,DEMA,-3.0887616,-59.963966,Pavilhão Rio Juruá - Térreo,?,?,?,?,?,Concluído,-
+45,46,Laboratório de Processos (LPRO),Laboratório,DEQ,-3.0891166,-59.964031,Pavilhão Rio Tapauá - Térreo,14h-21h,14h-21h,14h-21h,14h-21h,14h-21h,Concluído,-
+46,47,Laboratório de Processos Gráficos,Laboratório,DEG,?,?,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+47,48,Laboratório de Produção Gráfica (LABIGRAF),Laboratório,DEG,-3.08913,-59.963299,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+48,49,Laboratório de Projetos de Arquitetura,Laboratório,DAU,-3.0892882,-59.964424,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+49,50,Laboratório de Representação Tridimensional,Laboratório,DEG,-3.089127,-59.962898,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+50,51,Laboratório de Robótica e IA (LABRIA),Laboratório,DTEC,-3.088705,-59.963013,Pavilhão Rio Purus,?,?,?,?,?,Concluído,-
+51,52,Laboratório de Saneamento (LS),Laboratório,DEC,?,?,Pavilhão Rio Nhamundá - térreo,08h - 18h,?,?,?,?,Concluído,-
+52,53,Laboratório de Simulação Computacional (LABSIM),Laboratório,DEMEC,-3.0890768,-59.963943,Pavilhão Rio Tapauá - Térreo,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+53,54,Laboratório de Sistema de Controle (LSC),Laboratório,?,?,?,?,?,?,?,?,?,Concluído,-
+54,55,Laboratório de Sistemas Mecânicos e Controle,Laboratório,DEMEC,-3.0887966,-59.964092,Pavilhão Rio Juruá - Térreo,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+55,56,Laboratório de Soldagem,Laboratório,DEMEC,-3.0887482,-59.96389,Pavilhão Rio Juruá - Térreo,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+56,57,Laboratório de Teoria e História da Arquitetura,Laboratório,DAU,-3.0892618,-59.964382,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+57,58,Laboratório de Termociências,Laboratório,DEMEC,-3.0887632,-59.964226,Pavilhão Rio Juruá - Térreo,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,08h-12h; 14h-18h,Concluído,-
+58,59,Laboratório de Topografia (LTOP),Laboratório,DEC,?,?,Pavilhão Rio Xingú,?,?,?,?,?,Concluído,-
+59,60,Laboratório de Urbanismo,Laboratório,DAU,-3.08928,-59.96439,Pavilhão Rio Aripuanã - 1o A,?,?,?,?,?,Concluído,-
+60,61,Laboratório de Usabilidade e Interface (LABUSI),Laboratório,DEG,-3.089102,-59.963322,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+61,62,Laboratório Transportar,Laboratório,DEG,-3.088395,-59.963963,Bloco Vilar Fiuza - 1o A,?,?,?,?,?,Concluído,-
+62,63,Núcleo de Engenharia de Processos,Núcleo,DEQ,-3.087855,-59.964176,Bloco Vilar Fiuza - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+63,64,Núcleo de Transporte e Construção (NTC),Núcleo,DEP,-3.087855,-59.964176,Bloco Vilar Fiuza - Térreo,?,?,?,?,?,Concluído,-
+64,65,Oficina de Cerâmica,Oficina,DEG,-3.089055,-59.96299,Pavilhão Rio Japurá - Térreo,?,?,?,?,?,Concluído,-
+65,66,Oficina de Serigrafia,Oficina,DEG,-3089125,-59.963066,Pavilhão Rio Japurá - Térreo,?,?,?,8h-22h,8h-22h,Concluído,-
+66,67,Programa Coroado,Ações extensão,?,-3.087878,-59.964149,Bloco Vilar Fiuza - Térreo,?,?,?,8h-22h,8h-22h,Concluído,-
+67,68,Programa Tupé,Ações extensão,DEC,-3.087958,-59.9641,Bloco Vilar Fiuza - Térreo,08h - 22h,08h - 22h,08h - 22h,08h-22h,08h-22h,Concluído,-
+68,69,Sala 01,Sala de Aula,COPEN-FT,-3.08933,-59.963306,Pavilhão Rio Canumã - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+69,70,Sala 01 da Pós Graduação,Sala de Aula,?,-3.087825,-59.963894,Bloco Vilar Fiuza - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+70,71,Sala 02,Sala de Aula,COPEN-FT,-3.0893166,-59.963295,Bloco Nelson Ribeiro - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+71,72,Sala 03,Sala de Aula,COPEN-FT,-3.089355,-59.963207,Bloco Nelson Ribeiro - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+72,73,Sala 04,Sala de Aula,COPEN-FT,-3.0893366,-59.9632,Bloco Nelson Ribeiro - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+73,74,Sala 05,Sala de Aula,COPEN-FT,-3.0893183,-59.96314,Bloco Nelson Ribeiro - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+74,75,Sala 06,Sala de Aula,COPEN-FT,-3.0894384,-59.962948,Bloco Nelson Ribeiro - Térreo,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+75,76,Sala 09,Sala de Aula,COPEN-FT,-3.089325,-59.963306,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+76,77,Sala 10,Sala de Aula,COPEN-FT,-3.0893517,-59.963257,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+77,78,Sala 11,Sala de Aula,COPEN-FT,-3.0893617,-59.963192,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+78,79,Sala 12,Sala de Aula,COPEN-FT,-3.0893266,-59.963203,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+79,80,Sala 13,Sala de Aula,COPEN-FT,-3.0892916,-59.963201,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+80,81,Sala 14,Sala de Aula,COPEN-FT,-3.0893216,-59.963043,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+81,82,Sala 15,Sala de Aula,COPEN-FT,-3.0893867,-59.963032,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+82,83,Sala 16,Sala de Aula,COPEN-FT,-3.0893383,-59.962902,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+83,84,Sala 17,Sala de Aula,COPEN-FT,-3.0893083,-59.962856,Bloco Nelson Ribeiro - 1o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+84,85,Sala 18,Sala de Aula,COPEN-FT,-3.089275,-59.963497,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+85,86,Sala 19,Sala de Aula,COPEN-FT,-3.0893083,-59.963451,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+86,87,Sala 20,Sala de Aula,COPEN-FT,-3.0893183,-59.963391,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+87,88,Sala 21,Sala de Aula,COPEN-FT,-3.0893216,-59.963326,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+88,89,Sala 22,Sala de Aula,COPEN-FT,-3.0893116,-59.963295,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+89,90,Sala 23,Sala de Aula,COPEN-FT,-3.0893133,-59.963231,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+90,91,Sala 24,Sala de Aula,COPEN-FT,-3.089315,-59.963123,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+91,92,Sala 25,Sala de Aula,COPEN-FT,-3.0892766,-59.963112,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,8h-22h,8h-22h,Concluído,-
+92,93,Sala 26,Sala de Aula,COPEN-FT,-3.0892816,-59.963047,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,?,?,Concluído,-
+93,94,Sala 27,Sala de Aula,COPEN-FT,-3.0893083,-59.963005,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,?,?,Concluído,-
+94,95,Sala 28,Sala de Aula,COPEN-FT,-3.08932,-59.962936,Bloco Nelson Ribeiro - 2o A,8h-22h,8h-22h,8h-22h,?,?,Concluído,-
+95,96,Sala 29 (Antiga 206),Sala de Aula,COPEN-FT,-3.089047,-59.964191,Pavilhão Rio Tapauá - Térreo,?,?,?,?,?,Concluído,-
+96,97,Sala 30 (Antiga 207),Sala de Aula,COPEN-FT,-3.089038,-59.964283,Pavilhão Rio Tapauá - Térreo,?,?,?,?,?,Concluído,-
+97,98,Sala 31 (Antiga 216),Sala de Aula,COPEN-FT,-3.0884416,-59.964138,Pavilhão Rio Canumã - Térreo,?,?,?,?,?,Concluído,-
+98,99,Sala 32 (Antiga 217),Sala de Aula,COPEN-FT,-3.0884433,-59.964127,Pavilhão Rio Canumã - Térreo,?,?,?,?,?,Concluído,-
+99,100,Sala de Apoio Técnico (Antiga Sala 07),Sala de Apoio,FT,-3.0892866,-59.963364,Bloco Nelson Ribeiro - 1o A,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,08h-12h; 14h-21h,Concluído,-
+100,101,Sala de Estudo e Reuniões - Super,Sala de Estudos,DEP,-3.087818,-59.963943,Bloco Vilar Fiuza - 1o A,?,?,?,?,?,Concluído,-
+101,102,Sala de Estudos (Antiga Sala 08),Sala de Estudos,COPEN-FT,-3.089275,-59.963387,Bloco Nelson Ribeiro - 1o A,08h-12h; 14h-20h30,08h-12h; 14h-20h30,08h-12h; 14h-20h30,08h-18h,08h-18h,Concluído,-
+102,103,Sala de Estudos do PPGD,Sala de Estudos,?,-3.087958,-59.9641,Bloco da Adm. Ana Socorro - Térreo,?,?,?,08h-18h,08h-18h,Concluído,-
+103,104,Sala de Extensão,Ações extensão,FT,-3.087868,-59.963928,Bloco Vilar Fiuza - Térreo,08h - 18h,?,?,?,?,Concluído,-
+104,105,Sala de Multiuso 1,Multiuso,FT,-3.087802,-59.963108,Bloco da Adm. Ana Socorro - Térreo,08h-12h; 13h-17h,08h-12h; 13h-17h,08h-12h; 13h-17h,08h-12h; 13h-17h,08h-12h; 13h-17h,Concluído,-
+105,106,Sala de Multiuso 2,Multiuso,FT,-3.087798,-59.963039,Bloco da Adm. Ana Socorro - Térreo,08h-12h; 13h-17h,08h-12h; 13h-17h,08h-12h; 13h-17h,08h-12h; 13h-17h,08h-12h; 13h-17h,Concluído,-
